@@ -56,10 +56,10 @@ that offers unified APIs to connect and control multi-cloud resources and servic
   - #### VPC, VM, MariaDB 등 사용 가능한 서비스 정보
 - #### 멀티 클라우드 메타 정보 제공
   - #### 자원 및 서비스 요청을 위해 필요한 정보
-  - #### VM 이미지 정보, VM Spec 정보, VM 가격 정보 등
+  - #### VM 이미지 정보, VM Spec 정보, VM 가격 정보, 쿼터 정보 등
 - #### 멀티 클라우드 운영 지원 정보 제공
   - #### 자원 및 서비스 운영을 위해 필요한 정보
-  - #### 모니터링 정보, 이벤트 정보 등
+  - #### 태그 제어 및 정보 제공 등
 - #### 멀티 클라우드 네트워크 및 스토리지/데이터 관련 자원 생성 및 제어
 - #### 멀티 클라우드 가상 머신 인프라 생성 및 제어
 - #### 멀티 클라우드 컨테이너 인프라(Kubernetes) 생성 및 제어
@@ -101,7 +101,7 @@ that offers unified APIs to connect and control multi-cloud resources and servic
   네트워크 | VPC/Subnet, Security Group, Public IP, NLB 등
   VM 인프라 | VM, Keypair, Disk, Snapshot 등
   Container 인프라 | Kubernetes
-  스토리지/데이터 | FS, DBMS 등
+  스토리지/데이터 | Object Storage, DBMS 등
   
   &nbsp;&nbsp;※ Notice: 자원 및 서비스의 분류는 재정의 될 수 있음
 
@@ -115,7 +115,7 @@ that offers unified APIs to connect and control multi-cloud resources and servic
     ```
   - 태깅 소스 받기
     ```
-    git clone --recursive https://github.com/m-cmp/mc-infra-connector.git --branch v0.4.0
+    git clone --recursive https://github.com/m-cmp/mc-infra-connector.git --branch v1.0
     ```
 - #### CB-Spider 저장소에서 받는 방법
   - 최신 소스 받기
@@ -124,7 +124,7 @@ that offers unified APIs to connect and control multi-cloud resources and servic
     ```
   - 태깅 소스 받기
     ```
-    git clone https://github.com/cloud-barista/cb-spider.git --branch v0.11.2
+    git clone https://github.com/cloud-barista/cb-spider.git --branch v0.14.1
     ```
 
 <br>
